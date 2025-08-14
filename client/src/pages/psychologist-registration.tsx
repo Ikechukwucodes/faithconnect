@@ -36,14 +36,13 @@ export default function PsychologistRegistration() {
               <Heart className="text-primary text-2xl mr-3" />
               <span className="text-xl font-semibold text-accent" data-testid="text-logo">FaithMind Connect</span>
             </div>
-            <Button 
-              variant="ghost"
-              onClick={() => window.location.href = '/'} 
-              className="text-gray-600 hover:text-gray-900"
+            <a 
+              href="/" 
+              className="text-gray-600 hover:text-gray-900 px-3 py-2 rounded-md text-sm font-medium no-underline"
               data-testid="button-back"
             >
               Back to Home
-            </Button>
+            </a>
           </div>
         </nav>
       </header>
@@ -157,15 +156,14 @@ export default function PsychologistRegistration() {
             <p className="text-gray-600 mb-6" data-testid="text-apply-desc">
               Sign in with your Replit account to begin the verification process and join our network of Christian therapists.
             </p>
-            <Button 
-              onClick={() => window.location.href = '/api/login'} 
-              size="lg"
-              className="faith-button-primary text-lg px-8 py-4 mb-4"
+            <a 
+              href="/api/login" 
+              className="faith-button-primary text-lg px-8 py-4 mb-4 rounded-lg inline-flex items-center justify-center text-white no-underline hover:opacity-90 transition-colors"
               data-testid="button-signin"
             >
               Sign In to Apply
               <ArrowRight className="ml-2 h-5 w-5" />
-            </Button>
+            </a>
             <p className="text-xs text-gray-500 mt-4" data-testid="text-review">
               Application review typically takes 3-5 business days
             </p>

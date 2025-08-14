@@ -26,13 +26,13 @@ export default function Landing() {
               </div>
             </div>
             <div className="flex items-center space-x-4">
-              <Button 
-                onClick={() => window.location.href = '/api/login'} 
-                className="faith-button-primary px-4 py-2 rounded-lg text-sm font-medium"
+              <a 
+                href="/api/login" 
+                className="faith-button-primary px-4 py-2 rounded-lg text-sm font-medium inline-flex items-center text-white no-underline hover:opacity-90 transition-colors"
                 data-testid="button-signin"
               >
                 Sign In
-              </Button>
+              </a>
             </div>
           </div>
         </nav>
@@ -49,23 +49,20 @@ export default function Landing() {
               Connect with licensed Christian psychologists for compassionate, faith-integrated therapy sessions
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button 
-                onClick={() => window.location.href = '/register/patient'} 
-                size="lg"
-                className="faith-button-primary text-lg px-8 py-4"
+              <a 
+                href="/register/patient"
+                className="faith-button-primary text-lg px-8 py-4 rounded-lg inline-flex items-center justify-center text-white no-underline hover:opacity-90 transition-colors"
                 data-testid="button-find-therapist"
               >
                 Find a Therapist
-              </Button>
-              <Button 
-                onClick={() => window.location.href = '/register/psychologist'} 
-                variant="outline" 
-                size="lg"
-                className="text-lg px-8 py-4 border-primary text-primary hover:bg-primary hover:text-white"
+              </a>
+              <a 
+                href="/register/psychologist"
+                className="text-lg px-8 py-4 rounded-lg inline-flex items-center justify-center border-2 border-primary text-primary hover:bg-primary hover:text-white no-underline transition-colors"
                 data-testid="button-join-therapist"
               >
                 Join as a Therapist
-              </Button>
+              </a>
             </div>
             <p className="text-sm text-gray-500 mt-4 italic" data-testid="text-scripture">
               "Cast all your anxiety on him because he cares for you." - 1 Peter 5:7

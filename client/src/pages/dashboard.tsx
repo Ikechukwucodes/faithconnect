@@ -39,7 +39,7 @@ export default function Dashboard() {
     );
   }
 
-  const profileType = userProfile?.profile?.type;
+  const profileType = (userProfile as any)?.profile?.type;
 
   return (
     <div className="min-h-screen bg-gray-50">
@@ -73,9 +73,9 @@ export default function Dashboard() {
               >
                 Sign Out
               </Button>
-              {userProfile?.profileImageUrl && (
+              {(userProfile as any)?.profileImageUrl && (
                 <img 
-                  src={userProfile.profileImageUrl} 
+                  src={(userProfile as any).profileImageUrl} 
                   alt="Profile" 
                   className="w-8 h-8 rounded-full object-cover cursor-pointer"
                   data-testid="img-profile"
