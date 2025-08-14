@@ -50,7 +50,7 @@ export default function Landing() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button 
-                onClick={() => window.location.href = '/api/login'} 
+                onClick={() => window.location.href = '/register/patient'} 
                 size="lg"
                 className="faith-button-primary text-lg px-8 py-4"
                 data-testid="button-find-therapist"
@@ -58,7 +58,7 @@ export default function Landing() {
                 Find a Therapist
               </Button>
               <Button 
-                onClick={() => window.location.href = '/api/login'} 
+                onClick={() => window.location.href = '/register/psychologist'} 
                 variant="outline" 
                 size="lg"
                 className="text-lg px-8 py-4 border-primary text-primary hover:bg-primary hover:text-white"
