@@ -109,7 +109,7 @@ export default function PatientDashboard({ userProfile }: PatientDashboardProps)
     const matchesSearch = psych.specialization?.toLowerCase().includes(searchTerm.toLowerCase()) ||
                          userProfile?.firstName?.toLowerCase().includes(searchTerm.toLowerCase()) ||
                          userProfile?.lastName?.toLowerCase().includes(searchTerm.toLowerCase());
-    const matchesSpecialization = !selectedSpecialization || psych.specialization === selectedSpecialization;
+    const matchesSpecialization = !selectedSpecialization || selectedSpecialization === "all" || psych.specialization === selectedSpecialization;
     return matchesSearch && matchesSpecialization;
   });
 
@@ -301,7 +301,7 @@ export default function PatientDashboard({ userProfile }: PatientDashboardProps)
                   <SelectValue placeholder="All Specializations" />
                 </SelectTrigger>
                 <SelectContent>
-                  <SelectItem value="">All Specializations</SelectItem>
+                  <SelectItem value="all">All Specializations</SelectItem>
                   <SelectItem value="Anxiety & Depression">Anxiety & Depression</SelectItem>
                   <SelectItem value="Marriage Counseling">Marriage Counseling</SelectItem>
                   <SelectItem value="Family Therapy">Family Therapy</SelectItem>
