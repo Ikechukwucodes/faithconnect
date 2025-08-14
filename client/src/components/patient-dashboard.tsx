@@ -155,6 +155,10 @@ export default function PatientDashboard({ userProfile }: PatientDashboardProps)
               <Button 
                 className="flex items-center p-4 bg-secondary-50 rounded-lg hover:bg-secondary-100 transition duration-200 h-auto justify-start"
                 variant="ghost"
+                onClick={() => {
+                  // Scroll to the psychologist section
+                  document.getElementById('psychologist-section')?.scrollIntoView({ behavior: 'smooth' });
+                }}
                 data-testid="button-find-psychologist"
               >
                 <Search className="text-secondary text-xl mr-3" />
